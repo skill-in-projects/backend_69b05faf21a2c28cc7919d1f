@@ -267,7 +267,7 @@ public class TestController : ControllerBase
         return Ok(new { 
             RUNTIME_ERROR_ENDPOINT_URL = endpointUrl ?? "NOT SET",
             EnvironmentVariables = allEnvVars,
-            Message = "Use this endpoint to verify RUNTIME_ERROR_ENDPOINT_URL is set correctly"
+            Message = "Use this endpoint to verify RUNTIME_ERROR_ENDPOINT_URL is set correctly!!!"
         });
     }
 
